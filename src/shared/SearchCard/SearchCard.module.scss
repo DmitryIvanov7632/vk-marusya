@@ -1,0 +1,23 @@
+@use '../../styles/variables' as *;
+
+.search__card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  max-width: 543px;
+  height: 92px;
+  padding: 20px 8px;
+  text-wrap: nowrap;
+}
+
+.search__img {
+  width: 40px;
+  height: 52px;
+  margin-right: 16px;
+}
+
+.search__title {
+  margin-top: 8px;
+  font-size: $font-size-base;
+  line-height: $line-height-base;
+}

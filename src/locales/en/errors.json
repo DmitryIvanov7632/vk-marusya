@@ -1,0 +1,62 @@
+{
+  "errorName": "Server error",
+  "componentError": {
+    "errorOccurred": "An error occurred",
+    "invalidEmail": "Invalid email address",
+    "passwordTooShort": "Password is too short",
+    "nameRequired": "Name is required",
+    "surnameRequired": "Surname is required",
+    "passwordsDoNotMatch": "Passwords do not match",
+    "unknown": "Unknown error."
+  },
+  "serverError": {
+    "defaultMessage": "Something went wrong. Please try again.",
+    "badRequest": "Bad request. Please check the data you entered and try again.",
+    "badRequestSuggestion": "Check the data for accuracy and try again.",
+    "forbidden": "Access forbidden. You don't have permission to perform this action.",
+    "forbiddenSuggestion": "Check your access rights or contact the administrator.",
+    "notFound": "The requested resource was not found.",
+    "notFoundSuggestion": "Make sure the URL is correct.",
+    "methodNotAllowed": "Method not allowed. The server cannot process this method.",
+    "methodNotAllowedSuggestion": "Check the request method and try again.",
+    "notAcceptable": "The request is not acceptable.",
+    "notAcceptableSuggestion": "Check the request headers and try again.",
+    "requestTimeout": "The request timed out.",
+    "requestTimeoutSuggestion": "Try again later.",
+    "tooManyRequests": "Too many requests. Please wait a moment and try again.",
+    "tooManyRequestsSuggestion": "Please wait and try again later.",
+    "internalServerError": "Server error. Please try again later.",
+    "internalServerErrorSuggestion": "Please try again in a few minutes.",
+    "badGateway": "There are problems with the server, it may have been moved to another domain.",
+    "badGatewaySuggestion": "Try again later or contact support.",
+    "serviceUnavailable": "The service is temporarily unavailable.",
+    "serviceUnavailableSuggestion": "Try again later.",
+    "moved": "The resource has been moved to another domain.",
+    "movedSuggestion": "Please check if the URL is correct.",
+    "serverError": "Server error. We couldn't process your request.",
+    "serverErrorSuggestion": "Please try again later. It may be a temporary issue.",
+    "clientError": "There was an error with the request. Please check the request details.",
+    "clientErrorSuggestion": "Check the request details or contact support if the issue persists.",
+    "unauthorized": "Authorization error.",
+    "unauthorizedSuggestion": "Please log in manually.",
+    "unknown": "Unknown error."
+  },
+  "noticeMessage": {
+    "UserDataRemoved": "We have deleted your saved data to protect your security.",
+    "translateErrorFirstLevel": "High-quality translation failed. We have used automatic translation, so minor inaccuracies are possible.",
+    "translateErrorSecondLevel": "There was a problem while trying to translate the text.",
+    "addDelFavoriteError": "Error adding/removing favorite mark.",
+    "getGenreError": "Problem loading genre.",
+    "logoutError": "Error logging out. Please try again.",
+    "moveNotFound": "Movie not found.",
+    "topTenMovieError": "Error loading top movies list.",
+    "randomMovieError": "Error loading random movie.",
+    "getTrailerError": "Sorry, we don't have trailer."
+  },
+  "noticeOnClickText": {
+    "tryAgain": "Try again",
+    "navigateToGenres": "Return to genres page",
+    "navigateToHome": "Return to homepage",
+    "searchOnYouTube": "Search trailer on YouTube"
+  }
+}

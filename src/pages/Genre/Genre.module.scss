@@ -1,0 +1,26 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.genre {
+  @include flex-col;
+
+  button {
+    margin: 0 auto;
+  }
+}
+
+.genre__title {
+  @include flex-row;
+  justify-content: flex-start;
+  margin-bottom: 64px;
+
+  h1 {
+    @include section-title;
+    margin: 0 0 0 16px;
+  }
+}
+
+.genre__cards {
+  @include flex-row;
+  flex-wrap: wrap;
+}

@@ -1,0 +1,97 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+
+.auth {
+    padding: 40px;
+    width: 400px;
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    position: absolute;
+    top: 21%;
+    left: 39%;
+    text-align: center;
+
+    &::backdrop {
+        background-color: rgba($color: $color-text-dark, $alpha: 0.5);
+    }
+
+    &__close {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        background: none;
+        border: none;
+        background-color: $color-text-main;
+        cursor: pointer;
+    }
+
+    &__logo {
+        margin-bottom: 16px;
+        width: 132.13px;
+        height: 29.5px;
+
+        path {
+            fill: $color-text-dark;
+        }
+    }
+
+    &__title {
+        font-size: 20px;
+        font-weight: 600;
+        margin-bottom: 24px;
+    }
+
+    &__form {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    &__inputWrapper {
+        display: flex;
+        align-items: center;
+        border: 1px solid $color-input-border;
+        border-radius: 8px;
+        padding: 10px 12px;
+        background-color: #f9f9f9;
+
+        &.error {
+            border-color: red;
+        }
+    }
+
+    &__icon {
+        width: 20px;
+        height: 20px;
+        margin-right: 8px;
+        flex-shrink: 0;
+    }
+
+    &__input {
+        border: none;
+        outline: none;
+        background: transparent;
+        flex-grow: 1;
+        font-size: 14px;
+
+        &::placeholder {
+            color: #999;
+        }
+    }
+
+    &__btn {
+        margin-top: 24px;
+        background: none;
+        border: none;
+        color: #444;
+        text-decoration: underline;
+        cursor: pointer;
+        font-size: 14px;
+    }
+
+    .error &__input {
+        border-color: red;
+    }
+}

@@ -1,0 +1,75 @@
+{
+    "header": {
+        "home": "Главная",
+        "genres": "Жанры",
+        "search": "Поиск",
+        "login": "Войти"
+    },
+
+    "movieInfo": {
+        "trailer": "Трейлер",
+        "movieDetails": "О фильме"
+    },
+
+    "topTen": {
+        "topTenMovies": "Топ 10 фильмов"
+    },
+
+    "movie": {
+        "aboutTheMovie": "О фильме",
+        "budget": "Бюджет",
+        "revenue": "Выручка",
+        "director": "Режиссёр",
+        "productionCompany": "Продакшен",
+        "awards": "Награды",
+        "originalLanguage": "Язык оригинала",
+        "notData": "Нет данных"
+    },
+
+    "genres": {
+        "movieGenres": "Жанры фильмов"
+    },
+
+    "genre": {
+        "showMore": "Показать ещё"
+    },
+
+    "account": {
+        "myAccount": "Мой аккаунт",
+        "favoriteMovies": "Избранные фильмы",
+        "accountSettings": "Настройки аккаунта",
+        "logout": "Выйти из аккаунта",
+        "fullName": "Имя Фамилия",
+        "email": "Электронная почта",
+        "toggleTheme": "Сменить тему"
+    },
+
+    "auth": {
+        "registration": "Регистрация",
+        "email": "Электронная почта",
+        "password": "Пароль",
+        "confirmPassword": "Подтвердите пароль",
+        "firstName": "Имя",
+        "surname": "Фамилия",
+        "login": "Войти",
+        "createAccount": "Создать аккаунт",
+        "iHavePassword": "У меня есть пароль",
+        "registrationComplete": "Регистрация завершена",
+        "useYourEmailToLogIn": "Используйте вашу электронную почту для входа"
+    },
+    
+    "footer": {
+        "vk": "ВКонтакте",
+        "youtube": "YouTube",
+        "ok": "Одноклассники",
+        "telegram": "Telegram"
+    },
+
+    "search": {
+        "noResults": "По вашему запросу ничего не найдено"
+    },
+
+    "card": {
+        "moviePoster": "Постер фильма"
+    }
+}

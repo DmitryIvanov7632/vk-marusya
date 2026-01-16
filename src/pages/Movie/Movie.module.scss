@@ -1,0 +1,41 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.movie {
+  margin-top: 40px;
+}
+
+.movie__title {
+  @include section-title;
+}
+
+.movie__list {
+  list-style: none;
+
+  .descr:not(:last-child) {
+    margin-bottom: 24px;
+  }
+}
+
+.descr {
+  display: flex;
+  flex-direction: row;
+}
+
+.descr__container {
+  display: flex;
+  flex-direction: row;
+  max-width: 328px;
+  width: 100%;
+  text-wrap: nowrap;
+}
+
+.descr__dots {
+  display: block;
+  height: 78%;
+  width: 100%;
+  margin: 0 8px;
+  background-repeat: repeat-x;
+  background-position-y: bottom;
+  background-image: url('../../assets/icon/dotsForLine.svg');
+}

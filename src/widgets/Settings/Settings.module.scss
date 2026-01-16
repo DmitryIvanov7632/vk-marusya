@@ -1,0 +1,43 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.settings {
+  @include flex-col;
+  gap: 64px;
+  height: 440px;
+}
+
+.userData {
+  @include flex-row;
+  justify-content: flex-start;
+}
+
+.userData__avatar {
+  width: 60px;            
+  height: 60px;           
+  margin-right: 16px;
+  border-radius: 50%;     
+  background-color: #8d929b;
+  display: flex;          
+  align-items: center;    
+  justify-content: center;
+  font-size: 24px;        
+  font-weight: bold;      
+  color: $color-text-main;           
+  user-select: none;     
+}
+
+.userData__descr {
+  margin-bottom: 4px;
+}
+
+.userData__data {
+  font-size: $font-size-lg;
+  line-height: $line-height-lg;
+}
+
+.settings__btns {
+  @include flex-row;
+  justify-content: flex-start;
+  gap: 25px;
+}

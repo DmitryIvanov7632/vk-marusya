@@ -1,0 +1,37 @@
+@use './variables' as *;
+
+@mixin flex-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+@mixin flex-col {
+    display: flex;
+    flex-direction: column;
+}
+
+@mixin margin-algin-left {
+    margin: 0 auto 0 0;
+}
+
+@mixin btn-base {
+    height: 56px;
+    padding: 16px 48px;
+    border-radius: $border-radius-lg;
+    background-color: $color-btn-dark;
+    font-weight: 700;
+}
+
+@mixin rating-base {
+    justify-content: center;
+    border-radius: $border-radius-md;
+    font-weight: 700;
+    color: $color-text-main;
+}
+
+@mixin section-title {
+    margin-bottom: 64px;
+    font-size: $font-size-xl;
+    line-height: $line-height-xl;
+}

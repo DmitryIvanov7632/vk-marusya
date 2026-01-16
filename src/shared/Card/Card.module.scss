@@ -1,0 +1,25 @@
+@use '../../styles/variables' as *;
+
+.card {
+  width: 224px;
+  margin-bottom: 64px;
+  border-radius: 16px;
+  position: relative;
+  box-shadow: $bow-shadow-card;
+  cursor: pointer;
+
+  svg {
+    position: absolute;
+  }
+}
+
+.card__img {
+  border-radius: $border-radius-md;
+  
+}
+
+.card__favorIcon {
+  cursor: default;
+  top: 0%;
+  left: 90%;
+}

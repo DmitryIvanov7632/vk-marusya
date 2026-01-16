@@ -1,0 +1,30 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.favorites {
+  @include flex-row;
+  flex-wrap: wrap;
+
+  div {
+
+    &:hover .favorite__btn {
+      opacity: 1;
+    }
+  }
+}
+
+.favorite__btn {
+  position: absolute;
+  left: 204px;
+  top: -20px;
+  display: flex;
+  padding: 13.64px;
+  border-radius: 100%;
+  background-color: $color-text-main;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+
+  svg {
+    position: relative;
+  }
+}

@@ -1,0 +1,74 @@
+{
+    "header": {
+        "home":"Home",
+        "genres":"Genres",
+        "search":"Search",
+        "login":"Login"
+    },
+
+    "movieInfo": {
+        "trailer": "Trailer",
+        "movieDetails": "Movie Details"
+    },
+
+    "topTen": {
+        "topTenMovies": "Top Ten Movies"
+    },
+
+    "movie": {
+        "originalLanguage": "Original Language",
+        "aboutTheMovie": "About the Movie",
+        "budget": "Budget",
+        "revenue": "Revenue",
+        "director": "Director",
+        "productionCompany": "Production Company",
+        "awards": "Awards",
+        "notData": "Not data"
+    },
+
+    "genres": {
+        "movieGenres": "Movie Genres"
+    },
+
+    "genre": {
+        "showMore": "Show more"
+    },
+
+    "account": {
+        "myAccount": "My Account",
+        "favoriteMovies": "Favorite Movies",
+        "accountSettings": "Account Settings",
+        "logout": "Logout",
+        "fullName": "Full Name",
+        "email": "Email",
+        "toggleTheme": "Toggle Theme"
+    },
+    "auth": {
+        "registration": "Registration",
+        "email": "Email",
+        "password": "Password",
+        "confirmPassword": "Confirm Password",
+        "firstName": "First Name",
+        "surname": "Last Name",
+        "login": "Login",
+        "createAccount": "Create Account",
+        "iHavePassword": "I Have Password",
+        "registrationComplete": "Registration Complete",
+        "useYourEmailToLogIn": "Use Your Email To Log In"
+    },
+    
+    "footer": {
+        "vk": "VK",
+        "youtube": "YouTube",
+        "ok": "OK",
+        "telegram": "Telegram"
+    },
+
+    "search": {
+        "noSearchResults": "Nothing matches your search"
+    },
+
+    "card": {
+        "moviePoster": "Movie poster"
+    }
+}

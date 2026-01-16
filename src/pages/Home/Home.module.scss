@@ -1,0 +1,28 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.topTen {
+  margin-top: 43px;
+
+}
+.topTen__title {
+  @include section-title;
+}
+
+.topTen__cards {
+  @include flex-row;
+  flex-wrap: wrap;
+}
+
+.topTen__number {
+  padding: 8px 24px;
+  border-radius: $border-radius-xl;
+  color: $color-topTen-number;
+  background-color: $color-text-main;
+  font-weight: 700;
+  font-size: $font-size-lg;
+  line-height: $line-height-lg;
+  position: absolute;
+  top: -12px;
+  left: -12px;
+}

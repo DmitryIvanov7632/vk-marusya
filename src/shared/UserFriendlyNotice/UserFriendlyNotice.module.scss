@@ -1,0 +1,15 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.notice {
+    margin: 20px auto;
+    color: $color-input-error;
+}
+
+.refetch {
+    margin: auto;
+    padding: 10px 20px;
+    border: 1px solid $color-text-light;
+    border-radius: $border-radius-md;
+    color: $color-text-light;
+}

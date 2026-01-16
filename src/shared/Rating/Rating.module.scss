@@ -1,0 +1,37 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.rating_yellow {
+  @include flex-row;
+  @include rating-base;
+  background-color: $color-rating-yellow;
+}
+
+.rating_green {
+  @include flex-row;
+  @include rating-base;
+  background-color: $color-rating-green;
+}
+
+.rating_grey {
+  @include flex-row;
+  @include rating-base;
+  background-color: $color-rating-grey;
+}
+
+.rating_red {
+  @include flex-row;
+  @include rating-base;
+  background-color: $color-rating-red;
+}
+
+.rating__item {
+  margin-left: 4px;
+  margin: 4px 12px 4px 4px;
+}
+
+.rating__item_search {
+  margin: 2px 8px 2px 4px;
+  font-size: $font-size-xs;
+  line-height: $line-height-xs;
+}

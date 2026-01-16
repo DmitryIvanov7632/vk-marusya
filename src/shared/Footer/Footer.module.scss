@@ -1,0 +1,15 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.footer {
+  display: flex;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 42px 80px;
+  flex-direction: row-reverse;
+  gap: 24px;
+
+  a {
+    height: 36px;
+  }
+}

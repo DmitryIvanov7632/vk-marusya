@@ -1,0 +1,8 @@
+{
+    "hour_one": "{{count}} час",
+    "hour_few": "{{count}} часа",
+    "hour_many": "{{count}} часов",
+    "minute_one": "{{count}} минута",
+    "minute_few": "{{count}} минуты",
+    "minute_many": "{{count}} минут"
+  }

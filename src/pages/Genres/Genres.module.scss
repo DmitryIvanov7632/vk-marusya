@@ -1,0 +1,43 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.genres {
+  margin-top: 32px
+}
+
+.genres__title {
+  @include section-title;
+}
+
+.genres__cards {
+  @include flex-row;
+  flex-wrap: wrap;
+}
+
+.genres__card {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  gap: 40px;
+  width: 290px;
+  height: 304px;
+  margin-bottom: 64px;
+  border-radius: 24px;
+  box-shadow: $bow-shadow-card;
+  background-repeat: no-repeat;
+  cursor: pointer;
+}
+
+.genres__descr {
+  width: 290px;
+  height: 84px;
+  padding-top: 22px;
+  border-bottom-right-radius: 24px;
+  border-bottom-left-radius: 24px;
+  background-color: #0A0B0B;
+  text-align: center;
+  font-weight: 700;
+  font-size: $font-size-lg;
+  line-height: $line-height-lg;
+  z-index: 2;
+}

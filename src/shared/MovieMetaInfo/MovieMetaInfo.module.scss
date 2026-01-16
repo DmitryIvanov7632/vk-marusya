@@ -1,0 +1,19 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.movieMetaInfo {
+  @include flex-row;
+  max-width: 383px;
+  gap: 16px;
+  margin-bottom: 20px;
+  color: $color-text-light;
+}
+
+.search__movieMetaInfo {
+  @include flex-row;
+  max-width: 543px;
+  gap: 12px;
+  color: $color-text-light;
+  font-size: $font-size-sm;
+  line-height: $line-height-sm;
+}

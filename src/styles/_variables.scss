@@ -1,0 +1,60 @@
+// --------------------
+// Градиентный фон
+// --------------------
+$bg-color-start: #0c1a2e;
+$bg-color-end: #2c2d40;
+
+$bg-gradient: linear-gradient(to bottom, $bg-color-start, $bg-color-end);
+
+// --------------------
+// Цвета рейтинга
+// --------------------
+
+$color-rating-yellow: #a59400;
+$color-rating-green: #308e21;
+$color-rating-grey: #777777;
+$color-rating-red: #c72020;
+
+// --------------------
+// Семантические (фон, текст и т.п.)
+// --------------------
+$color-bg: $bg-gradient;         
+$color-text-main: #ffffff;         
+$color-text-light: #b9bcc2;        
+$color-text-dark: #000000;        
+$color-topTen-number: #6A5DC2;     
+$color-btn-dark: #393b3c;
+$color-btn-light: #67a5eb;
+
+$color-input-error: #FF7575;
+$color-input-border: #999999;
+
+$bow-shadow-card: 0 0 80px rgba($color: $color-text-main, $alpha: 0.3);
+
+// --------------------
+// Типографика (Fonts)
+// --------------------
+
+$font-size-xs: 12px;
+$font-size-sm: 14px;
+$font-size-base: 18px;
+$font-size-lg: 24px;
+$font-size-xl: 40px;
+$font-size-xxl: 48px;
+
+$line-height-xs: 16px;
+$line-height-sm: 20px;
+$line-height-base: 24px;
+$line-height-lg: 32px;
+$line-height-xl: 48px;
+$line-height-xxl: 56px;
+
+// --------------------
+// Размеры (Sizes)
+// --------------------
+$border-radius-sm: 8px;
+$border-radius-md: 16px;
+$border-radius-base: 24px;
+$border-radius-lg: 28px;
+$border-radius-xl: 50px;
+

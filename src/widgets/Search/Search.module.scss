@@ -1,0 +1,49 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.search {
+  position: relative;
+  max-width: 655px;
+  width: 100%;
+}
+
+.search__input_wrapper {
+  position: relative;
+}
+
+.search__input {
+  max-width: 655px;
+  width: 100%;
+  padding: 14px 52px;
+  border-radius: $border-radius-sm;
+  background-color: #393B3C;
+  
+  &::placeholder {
+    color: rgba($color: $color-text-main, $alpha: 0.5);
+    
+  }
+}
+
+.search__icon {
+  position: absolute;
+  top: 30%;
+  left: 3%;
+}
+
+.search__clearIcon {
+  position: absolute;
+  top: 30%;
+  right: 3.5%;
+}
+
+.search__results {
+  position: absolute;
+  top: 114%;
+  right: 0%;
+  width: 559px;
+  height: 476px;
+  padding: 8px;
+  border-radius: $border-radius-sm;
+  background-color: $color-btn-dark;
+  z-index: 3;
+}
